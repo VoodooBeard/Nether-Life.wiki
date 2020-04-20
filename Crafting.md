@@ -11,7 +11,7 @@ Certain dyes can be mixed to produce ones that would ordinarily be unobtainable 
 * Green = Blue + Yellow
 * Brown = Orange + Black
 
-Red and Yellow dyes can be obtained from crafting Nether Wart and Glowstone Dust respectively.
+Red and Yellow dyes can be obtained from crafting Nether Wart or Glowstone Dust respectively.
 
 ### Cobblestone
 Cobble stone can be crafting with a 2x2 of alternating Blackstone and Nether Quartz.
