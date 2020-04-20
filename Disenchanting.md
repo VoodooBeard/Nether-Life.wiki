@@ -1,1 +1,1 @@
-Disenchanting
+Enchanted items, such as tools and armour, can be disenchanted by throwing them on top of an Anvil along with a Book and Quill.
