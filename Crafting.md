@@ -1,1 +1,35 @@
-Recipe Additions
+Crafting recipe changes and additions.
+
+### Soul Sand
+Soul Sand can be used as a replacement for regular Sand in the crafting of Concrete Powder and TNT.
+
+### Concrete
+Concrete blocks can be crafted by surrounding a Water Bucket with Concrete Powder.
+
+### Dyes
+Certain dyes can be mixed to produce ones that would ordinarily be unobtainable in the Nether.
+* Green = Blue + Yellow
+* Brown = Orange + Black
+
+Red and Yellow dyes can be obtained from crafting Nether Wart and Glowstone Dust respectively.
+
+### Cobblestone
+Cobble stone can be crafting with a 2x2 of alternating Blackstone and Nether Quartz.
+
+### Scaffolding
+Scaffolding can be crafted using Sticks rather than Bamboo.
+
+### Blue Ice
+Blue Ice and be crafted with a Water Bucket, Lapis Lazuli and an Eye of Ender.
+
+### Paper
+Paper can be crafted using a mixture of three Twisting or Weeping Vines.
+
+### Anvil
+Due to the scarcity of Iron, the anvil recipe now only requires one block and 6 ingots of Iron.
+
+### Stone Tools and Weapons
+Stone tools and weapons can be crafted from Basalt, in addition to Blackstone or Cobblestone.
+
+### Mushroom Stew
+Mushroom Stew can be crafted using two of any combination of the Red Mushroom, Brown Mushroom, Warped Fungus or Crimson Fungus.
