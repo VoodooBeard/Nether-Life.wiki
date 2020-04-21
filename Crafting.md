@@ -14,7 +14,7 @@ Certain dyes can be mixed to produce ones that would ordinarily be unobtainable 
 Red and Yellow dyes can be obtained from crafting Nether Wart or Glowstone Dust respectively.
 
 ### Cobblestone
-Cobble stone can be crafting with a 2x2 of alternating Blackstone and Nether Quartz.
+Cobble stone can be crafting with a 2x2 of alternating Basalt and Nether Quartz.
 
 ### Scaffolding
 Scaffolding can be crafted using Sticks rather than Bamboo.
@@ -42,3 +42,6 @@ Crafting a Book and Quill requires Black Dye rather than an Ink Sac.
 
 ### Jukebox
 Crafting a Jukebox requires a Gold Ingot rather than a Diamond.
+
+### Furnace
+Blackstone is the only valid material to craft a Furnace.
