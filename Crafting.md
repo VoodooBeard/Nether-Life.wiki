@@ -23,7 +23,7 @@ Scaffolding can be crafted using Sticks rather than Bamboo.
 Blue Ice and be crafted with a Water Bucket, Lapis Lazuli and an Eye of Ender.
 
 ### Paper
-Paper can be crafted using a mixture of three Twisting or Weeping Vines.
+Paper can be crafted using any mixture of three Twisting or Weeping Vines.
 
 ### Anvil
 Due to the scarcity of Iron, the anvil recipe now only requires one block and 6 ingots of Iron.
