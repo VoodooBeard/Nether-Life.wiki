@@ -39,3 +39,6 @@ A name tag can be crafted with Paper, a Gold Ingot and String.
 
 ### Book and Quill
 Crafting a Book and Quill requires Black Dye rather than an Ink Sac.
+
+### Jukebox
+Crafting a Jukebox requires a Gold Ingot rather than a Diamond.
