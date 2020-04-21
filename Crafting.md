@@ -33,3 +33,6 @@ Stone tools and weapons can be crafted from Basalt, in addition to Blackstone or
 
 ### Mushroom Stew
 Mushroom Stew can be crafted using two of any combination of the Red Mushroom, Brown Mushroom, Warped Fungus or Crimson Fungus.
+
+### Name Tag
+A name tag can be crafted with Paper, a Gold Ingot and String.
