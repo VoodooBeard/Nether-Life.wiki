@@ -47,5 +47,6 @@ Crafting a Jukebox requires a Gold Ingot rather than a Diamond.
 Blackstone is the only valid material to craft a Furnace.
 
 ### Elytra
-An Elytra can be crafted using the recipe below.
+An Elytra can be crafted using the recipe below and can be repaired using Ghast Membranes.
+
 ![Elytra Recipe](https://i.imgur.com/aISi9cy.png)
