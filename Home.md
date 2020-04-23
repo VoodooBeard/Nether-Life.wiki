@@ -8,5 +8,6 @@ After installing the data pack in a new (preferably superflat void preset) world
 When updating to a newer version, run `/reload` when you join the world to unlock any changes in the Recipe Book.
 
 
+
 Enjoy!
 -VB
